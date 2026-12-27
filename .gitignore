@@ -1,0 +1,10 @@
+# Only the mod's own source is kept here. Never add game files, builds, test results or saves.
+*
+!.gitignore
+!README.md
+!build.ps1
+!pack.ps1
+!selftest.ps1
+!src/
+!src/**/
+!src/**/*.cs
