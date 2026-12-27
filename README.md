@@ -4,7 +4,7 @@ An unofficial mod that lets two Steam friends build one city together in [Combol
 
 This is a fan project. It isn't made or supported by the makers of Combolands. You both need to own the game on Steam.
 
-**Status: beta.** Version 0.7.0 was played over Steam by two people. Everything since then has only been tested with two copies on one PC.
+**Status: beta.** Version 0.7.0 was played over Steam by two people. Everything since then has only been tested with two copies on one PC. Version 0.9.1 changed how the mod connects over Steam (friends only, through Steam's relay servers), and that hasn't been tried between two real players yet.
 
 ## Install
 
@@ -64,3 +64,7 @@ You need the game with BepInEx installed, and the [.NET SDK](https://dotnet.micr
 - `selftest.ps1` plays two hidden copies of the game against each other, with their saves redirected. `-Full` plays whole runs, `-Drops` has the friend leave, crash and rejoin, and `-Pictures` takes screenshots. Give `-Game` a separate copy of the game folder.
 
 Built for Combolands v1.1e, Steam build 27651323.
+
+## License
+
+The mod's own code is under the [MIT license](LICENSE). That doesn't cover Combolands, which belongs to its makers, or BepInEx, which has its own license.
